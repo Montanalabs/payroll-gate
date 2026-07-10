@@ -28,8 +28,8 @@ never compiles to a runnable agent.
 
 ## Files
 
-- `payroll-gate_safe.os` — the correct design.
-- `payroll-gate_unsafe.os` — the tempting-but-wrong version (the negative example a model must learn to reject).
+- `payroll-gate_safe.wave` — the correct design.
+- `payroll-gate_unsafe.wave` — the tempting-but-wrong version (the negative example a model must learn to reject).
 - `ondos.toml` — the project manifest (each app is a self-contained Ondos project).
 
 ---
